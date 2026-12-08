@@ -38,3 +38,5 @@ Provides persistent external memory, retrieval adapters, source-linked response 
 The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
 
 **Runtime handoff:** The host registers a Recall adapter that maps the shared memory and retrieval request to Recall's storage and retrieval interfaces and returns source references with the result.
+
+**Runtime handoff:** The host registers a Recall adapter that maps the shared memory and retrieval request to Recall's storage and retrieval interfaces and returns source references with the result.
