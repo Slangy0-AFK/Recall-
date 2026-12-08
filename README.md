@@ -26,3 +26,13 @@ The results are tied to the recorded revisions, model configuration, and qualifi
 ## Development
 
 Use the repository test instructions and pinned model revisions when reproducing qualification runs. Preserve the run configuration, source revisions, and machine-readable outputs with each report.
+
+## Integration with the AI Reliability & Operations Framework
+
+**System role:** Memory and retrieval.
+
+Provides persistent external memory, retrieval adapters, source-linked response handling, and qualification records to the AI Reliability framework.
+
+**Connection contract:** A memory/retrieval adapter maps the framework's task and source contracts to Recall storage and retrieval operations and returns source references with results.
+
+The central integration guide and module inventory are maintained in the [AI Reliability & Operations Framework](https://github.com/Slangy0-AFK/AI-Reliability-Operations-Framework). Each repository retains its own source, version history, and release process.
