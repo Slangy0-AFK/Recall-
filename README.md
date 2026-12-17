@@ -1,5 +1,7 @@
 # Recall and DeepTrace
 
+Recall is the testing and proof layer: it runs repeatable qualification checks across the other tools and records evidence, so results can be verified instead of trusted.
+
 Recall is a retrieval and memory evaluation framework built on the execution foundations of the Zeta Scaling Toolkit. It brings together persistent external memory, retrieval adapters, source-grounded response handling, and repeatable qualification workflows.
 
 ## System capabilities
